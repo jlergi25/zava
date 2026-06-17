@@ -1,0 +1,707 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Производство деревянных хозблоков и домиков под заказ в Минске и РБ</title>
+    <!-- Подключаем наш чистый независимый файл стилей -->
+    <link rel="stylesheet" href="style.css?v=1.911121">
+    <link rel="stylesheet" href="swiper/swiper-bundle.min.css">
+
+</head>
+<body>
+
+<!-- НАВИГАЦИЯ -->
+<nav class="apple-nav">
+    <div class="container nav-flex">
+        <a class="logo-text" href="#">Листвич<span>.</span>дилер</a>
+        <div>
+            <a href="tel:+375298059997" class="phone-text">+375 (29) 000-00-00</a>
+        </div>
+    </div>
+</nav>
+
+<!-- ГЛАВНЫЙ ЭКРАН -->
+<header class="hero-apple">
+    <div class="container">
+        <div class="row align-items-center">
+            <div class="col-lg-7 text-center text-lg-start">
+                <span class="tag-premium">// ЭКО-ЭСТЕТИКА И ПРАКТИЧНОСТЬ</span>
+                <h1>Уютные деревянные строения для дачи</h1>
+                <p class="hero-lead">Собственное производство современных хозблоков, садовых домиков и бань из сухой
+                    древесины. Официальный дилер завода «Листвич».</p>
+                <a href="#catalog" class="btn-apple">Смотреть проекты</a>
+                <div class="hero-chips">
+                    <div class="chip-item"><span>✓</span> 15 дней изготовление</div>
+                    <div class="chip-item"><span>✓</span> Сборка за 1 день</div>
+                    <div class="chip-item"><span>✓</span> Доставка манипулятором</div>
+                </div>
+            </div>
+
+            <div class="col-lg-5">
+                <div class="box-premium">
+                    <h3 class="text-center">Расчет стоимости</h3>
+                    <p class="text-muted text-center small"
+                       style="font-size: 0.85rem; margin-bottom: 25px; color: #86868b;">Узнайте заводскую цену вашей
+                        постройки</p>
+                    <form id="constructor-form">
+                        <div style="margin-bottom: 15px;">
+                            <label class="label-studio">1. Выберите габариты</label>
+                            <div style="display: flex; gap: 8px;">
+                                <input type="radio" name="size" id="size1" value="2150" checked>
+                                <label for="size1" class="chip-item text-center w-100" style="cursor:pointer;">3 х 2
+                                    м</label>
+
+                                <input type="radio" name="size" id="size2" value="3300">
+                                <label for="size2" class="chip-item text-center w-100" style="cursor:pointer;">4 х 2
+                                    м</label>
+
+                                <input type="radio" name="size" id="size3" value="6600">
+                                <label for="size3" class="chip-item text-center w-100" style="cursor:pointer;">6 х 3
+                                    м</label>
+                            </div>
+                        </div>
+                        <div style="margin-bottom: 15px;">
+                            <label class="label-studio">2. Внешняя обшивка</label>
+                            <select class="input-apple" id="cladding-select">
+                                <option value="0">Отборная вагонка (Базовая)</option>
+                                <option value="450">Имитация бруса (+450 Br)</option>
+                                <option value="900">Блок-хаус премиум (+900 Br)</option>
+                            </select>
+                        </div>
+                        <div style="margin-bottom: 20px;">
+                            <label class="label-studio">3. Кровельный материал</label>
+                            <select class="input-apple" id="roof-select">
+                                <option value="0">Стандартный рубероид</option>
+                                <option value="350">Мягкая черепица (+350 Br)</option>
+                            </select>
+                        </div>
+                        <div style="background: #f5f5f7; padding: 15px; border-radius: 14px; margin-bottom: 20px; text-align: center; border: 1px solid #e8e8ed;">
+                            <div style="font-size: 0.8rem; color: #86868b; font-weight: 600; text-transform: uppercase;">
+                                Итого под ключ:
+                            </div>
+                            <div id="live-price"
+                                 style="font-size: 2rem; font-weight: 700; color: #a3704c; margin-top: 4px;">2 150 Br
+                            </div>
+                        </div>
+                        <div style="margin-bottom: 15px;">
+                            <input type="tel" class="input-apple" id="calc-phone" placeholder="+375 (XX) XXX-XX-XX"
+                                   required>
+                        </div>
+                        <button type="submit" class="btn-apple w-100">ЗАФИКСИРОВАТЬ СТОИМОСТЬ</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</header>
+
+<!-- СЕКЦИЯ: ГАЛЕРЕЯ / ПОРТФОЛИО -->
+<section class="gallery-wrap" id="portfolio">
+    <div class="container">
+        <div class="text-center" style="margin-bottom: 50px;">
+            <span class="tag-premium">// НАШЕ ПОРТФОЛИО</span>
+            <h2>Реализованные объекты</h2>
+            <p style="color: var(--apple-gray); max-width: 500px; margin: 10px auto 0;">Живые фотографии построек,
+                которые мы уже изготовили, доставили и собрали на участках заказчиков.</p>
+        </div>
+
+        <div class="gallery-grid">
+            <div class="gallery-col-6">
+                <div class="gallery-item" style="height: 380px;">
+                    <img src="https://listvich.by/wp-content/uploads/2021/10/7-e1635676315380.jpg" class="gallery-img">
+                    <div class="gallery-info-layer">
+                        <h4 class="gallery-title">Современный хозблок 6х3м с террасой</h4>
+                        <div class="gallery-loc">📍 Минский р-н, д. Тарасово</div>
+                    </div>
+                </div>
+            </div>
+            <div class="gallery-col-6">
+                <div class="gallery-item" style="height: 380px;">
+                    <img src="https://listvich.by/wp-content/uploads/2021/11/1649625019744.jpg" class="gallery-img">
+                    <div class="gallery-info-layer">
+                        <h4 class="gallery-title">Дачный домик «Уют» из имитации бруса</h4>
+                        <div class="gallery-loc">📍 Смолевичский р-н, СТ «Алеся»</div>
+                    </div>
+                </div>
+            </div>
+            <div class="gallery-col-4">
+                <div class="gallery-item">
+                    <img src="https://listvich.by/wp-content/uploads/2021/11/img_20220331_091045.jpg"
+                         class="gallery-img">
+                    <div class="gallery-info-layer">
+                        <h4 class="gallery-title">Компактная баня 4х2.3м под ключ</h4>
+                        <div class="gallery-loc">📍 Логойское направление</div>
+                    </div>
+                </div>
+            </div>
+            <div class="gallery-col-4">
+                <div class="gallery-item">
+                    <img src="https://listvich.by/wp-content/uploads/2022/05/1651734492634.jpg" class="gallery-img">
+                    <div class="gallery-info-layer">
+                        <h4 class="gallery-title">Хозблок 3х2м для садового инвентаря</h4>
+                        <div class="gallery-loc">📍 Брестское направление, д. Щомыслица</div>
+                    </div>
+                </div>
+            </div>
+            <div class="gallery-col-4">
+                <div class="gallery-item">
+                    <img src="https://listvich.by/wp-content/uploads/2021/10/2.jpg" class="gallery-img">
+                    <div class="gallery-info-layer">
+                        <h4 class="gallery-title">Усиленный вольер «Гард» для собаки</h4>
+                        <div class="gallery-loc">📍 Пуховичский р-н</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- БЛОК: ТЕХНОЛОГИЧЕСКИЙ КОНСТРУКТИВ -->
+<section class="space-lg bg-apple-gray" id="engineering">
+    <div class="container">
+        <div class="row engineering-row">
+            <!-- Левая колонка: Заголовок и описание -->
+            <div class="col-lg-5">
+                <div class="engineering-title-box">
+                    <span class="tag-premium"
+                          style="text-align: left; font-weight: 700;">// Надежность конструкции</span>
+                    <h2 class="engineering-title">Конструктив в деталях</h2>
+                    <p class="node-text" style="font-size: 1.05rem;">Каждый узел строения рассчитан на экстремальные
+                        ветровые и снеговые нагрузки. Мы поставляем малые архитектурные формы, которые служат
+                        десятилетиями, идеально сохраняя свою заводскую геометрию.</p>
+                </div>
+            </div>
+
+            <!-- Правая колонка: 3 премиальных УТП-узла -->
+            <div class="col-lg-7">
+                <div class="engineering-list">
+
+                    <!-- Узел 1 -->
+                    <div class="box-premium node-box">
+                        <span class="label-studio node-label">Узел 01 // Калиброванный брус</span>
+                        <h4 class="node-title">Сухая древесина камерной сушки</h4>
+                        <p class="node-text">Влажность пиломатериала строжайше контролируется (не более 12-14%).
+                            Строение не поведёт, исключено появление сквозных зазоров и глубоких трещин после первой
+                            зимы.</p>
+                    </div>
+
+                    <!-- Узел 2 -->
+                    <div class="box-premium node-box">
+                        <span class="label-studio node-label">Узел 02 // Защита основания</span>
+                        <h4 class="node-title">Глубокая антисептическая пропитка</h4>
+                        <p class="node-text">Нижняя обвязка фундамента и лаги пола проходят заводскую обработку
+                            специализированными составами под давлением. Полная консервация дерева от сырости грунта и
+                            гниения.</p>
+                    </div>
+
+                    <!-- Узел 3 -->
+                    <div class="box-premium node-box">
+                        <span class="label-studio node-label">Узел 03 // Климатический барьер</span>
+                        <h4 class="node-title">Диффузионные влагозащитные мембраны</h4>
+                        <p class="node-text">Применение профессиональных изоляционных барьеров. Стены хозблока надёжно
+                            защищены от продувания и косого дождя, при этом внутри конструкции не скапливается
+                            конденсат.</p>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<!-- СЕКЦИЯ КАТАЛОГА -->
+<section id="catalog" class="apple-catalog">
+    <div class="container">
+        <div class="text-center" style="margin-bottom: 55px;">
+            <span class="tag-premium">// Наши готовые объекты</span>
+            <h2 style="color: var(--apple-dark);">Каталог готовых решений</h2>
+            <p style="color: var(--apple-gray); max-width: 500px; margin: 10px auto 30px;">Поставки напрямую с завода.
+                Идеальная стыковка узлов. Монтаж за 24 часа.</p>
+
+            <!-- Новые премиум-кнопки фильтрации каталога -->
+            <div style="display: flex; justify-content: center; gap: 10px; flex-wrap: wrap; margin-bottom: 20px;">
+                <button type="button" class="btn-apple-sm filter-btn active-filter" data-filter="all">Все объекты
+                </button>
+                <button type="button" class="btn-apple-sm filter-btn" data-filter="хозблок">Хозблоки</button>
+                <button type="button" class="btn-apple-sm filter-btn" data-filter="дом">Дачные дома</button>
+                <button type="button" class="btn-apple-sm filter-btn" data-filter="баня">Бани</button>
+            </div>
+        </div>
+
+
+        <div class="grid-apple-3">
+            <!-- 1. Хозблок 3х2 Стандарт-М -->
+            <div class="catalog-item" data-category="хозблок">
+                <div class="apple-card">
+                    <div class="apple-img-box">
+                        <img src="https://listvich.by/wp-content/uploads/2022/06/1655752562838-e1655754794162.jpg?v=1655753316"
+                             class="apple-img">
+                        <span class="apple-badge">Популярное</span>
+                    </div>
+                    <div class="apple-body">
+                        <h4 class="apple-title">Хозблок 3х2 «Стандарт-М»</h4>
+                        <p class="apple-specs">Габариты: 3.0 х 2.0 м / Кровля: Технониколь / Каркас: Сухой брус
+                            50х50</p>
+                        <div class="apple-price-row">
+                            <div>
+                                <div class="apple-old-val">2 400 Br</div>
+                                <div class="apple-new-val">2 150 Br</div>
+                            </div>
+                            <button type="button" class="btn-apple-sm">Проект</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- 2. Хозблок 6х3 с верандой -->
+            <div class="catalog-item" data-category="хозблок">
+                <div class="apple-card">
+                    <div class="apple-img-box">
+                        <img src="https://listvich.by/wp-content/uploads/2023/04/polish_save-4-e1777036075409.png?v=1777035149"
+                             class="apple-img">
+                        <span class="apple-badge">Хит продаж</span>
+                    </div>
+                    <div class="apple-body">
+                        <h4 class="apple-title">Хозблок 6х3 с верандой</h4>
+                        <p class="apple-specs">Габариты: 6.0 х 3.0 м / Терраса: 2.0 м / Отделка: Имитация бруса
+                            (А-класс)</p>
+                        <div class="apple-price-row">
+                            <div>
+                                <div class="apple-old-val">6 800 Br</div>
+                                <div class="apple-new-val">6 600 Br</div>
+                            </div>
+                            <button type="button" class="btn-apple-sm">Проект</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- 3. Садовый дом Уют-Эко -->
+            <div class="catalog-item" data-category="дом">
+                <div class="apple-card">
+                    <div class="apple-img-box">
+                        <img src="https://listvich.by/wp-content/uploads/2021/11/1651734492634.jpg?v=1651734983"
+                             class="apple-img">
+                        <span class="apple-badge">Новинка</span>
+                    </div>
+                    <div class="apple-body">
+                        <h4 class="apple-title">Садовый дом «Уют-Эко»</h4>
+                        <p class="apple-specs">Габариты: 5.0 х 4.0 м / Остекление: Заводское ПВХ / Утепление: Кнауф</p>
+                        <div class="apple-price-row">
+                            <div>
+                                <div class="apple-old-val">12 500 Br</div>
+                                <div class="apple-new-val">11 900 Br</div>
+                            </div>
+                            <button type="button" class="btn-apple-sm">Проект</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- 4. Хозблок 4х2 Дуэт -->
+            <div class="catalog-item" data-category="хозблок">
+                <div class="apple-card">
+                    <div class="apple-img-box">
+                        <img src="https://listvich.by/wp-content/uploads/2024/08/img_20240612_145152_657.webp"
+                             class="apple-img">
+                        <span class="apple-badge">Два входа</span>
+                    </div>
+                    <div class="apple-body">
+                        <h4 class="apple-title">Хозблок 4х2 «Дуэт» (Сарай + Туалет)</h4>
+                        <p class="apple-specs">Габариты: 4.0 х 2.0 м / Раздельные зоны / Внутренняя перегородка</p>
+                        <div class="apple-price-row">
+                            <div>
+                                <div class="apple-old-val">3 600 Br</div>
+                                <div class="apple-new-val">3 300 Br</div>
+                            </div>
+                            <button type="button" class="btn-apple-sm">Проект</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- 5. Баня Модуль-Лайт -->
+            <div class="catalog-item" data-category="баня">
+                <div class="apple-card">
+                    <div class="apple-img-box">
+                        <img src="https://listvich.by/wp-content/uploads/2021/11/1-600x600-optimized.jpeg?v=1681158084"
+                             class="apple-img">
+                        <span class="apple-badge">Баня под ключ</span>
+                    </div>
+                    <div class="apple-body">
+                        <h4 class="apple-title">Деревянная баня «Модуль-Лайт»</h4>
+                        <p class="apple-specs">Габариты: 4.0 х 2.3 м / Парная: Отборная ольха / Печь в комплекте</p>
+                        <div class="apple-price-row">
+                            <div>
+                                <div class="apple-old-val">9 200 Br</div>
+                                <div class="apple-new-val">8 700 Br</div>
+                            </div>
+                            <button type="button" class="btn-apple-sm">Проект</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- 6. Беседка Сканди -->
+            <div class="catalog-item" data-category="all">
+                <div class="apple-card">
+                    <div class="apple-img-box">
+                        <img src="https://listvich.by/wp-content/uploads/2022/10/1666970007365.jpg?v=1666970906"
+                             class="apple-img">
+                        <span class="apple-badge">Беседка</span>
+                    </div>
+                    <div class="apple-body">
+                        <h4 class="apple-title">Открытая беседка «Сканди»</h4>
+                        <p class="apple-specs">Габариты: 3.5 х 3.5 м / Декоративные перголы / Массив сосны</p>
+                        <div class="apple-price-row">
+                            <div>
+                                <div class="apple-old-val">4 500 Br</div>
+                                <div class="apple-new-val">4 100 Br</div>
+                            </div>
+                            <button type="button" class="btn-apple-sm">Проект</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- 7. Вольер для собак Премиум -->
+            <div class="catalog-item" data-category="all">
+                <div class="apple-card">
+                    <div class="apple-img-box">
+                        <img src="https://listvich.by/wp-content/uploads/2022/04/1649843173758.jpg?v=1649843368"
+                             class="apple-img">
+                        <span class="apple-badge">Вольеры</span>
+                    </div>
+                    <div class="apple-body">
+                        <h4 class="apple-title">Вольер «Гард-1» для крупных собак</h4>
+                        <p class="apple-specs">Габариты: 3.0 х 2.0 м / Усиленная металлическая решетка / Зона
+                            зимника</p>
+                        <div class="apple-price-row">
+                            <div>
+                                <div class="apple-old-val">2 900 Br</div>
+                                <div class="apple-new-val">2 650 Br</div>
+                            </div>
+                            <button type="button" class="btn-apple-sm">Проект</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- 8. Дачный дом Усадьба-2 -->
+            <div class="catalog-item" data-category="дом">
+                <div class="apple-card">
+                    <div class="apple-img-box">
+                        <img src="https://listvich.by/wp-content/uploads/2021/11/10.jpg?v=1635964941" class="apple-img">
+                        <span class="apple-badge">Резиденция</span>
+                    </div>
+                    <div class="apple-body">
+                        <h4 class="apple-title">Двухкомнатный дом «Усадьба-2»</h4>
+                        <p class="apple-specs">Габариты: 6.0 х 5.0 м / Две жилые комнаты / Усиленная стропильная
+                            система</p>
+                        <div class="apple-price-row">
+                            <div>
+                                <div class="apple-old-val">19 800 Br</div>
+                                <div class="apple-new-val">18 500 Br</div>
+                            </div>
+                            <button type="button" class="btn-apple-sm">Проект</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- 9. Хозблок 5х2 с навесом -->
+            <div class="catalog-item" data-category="хозблок">
+                <div class="apple-card">
+                    <div class="apple-img-box">
+                        <img src="https://listvich.by/wp-content/uploads/2022/06/1655748448965.jpg?v=1655753283"
+                             class="apple-img">
+                        <span class="apple-badge">С навесом</span>
+                    </div>
+                    <div class="apple-body">
+                        <h4 class="apple-title">Хозблок 5х2 с дровницей</h4>
+                        <p class="apple-specs">Габариты: 5.0 х 2.0 м / Закрытый блок 3м / Боковой навес под дрова 2м</p>
+                        <div class="apple-price-row">
+                            <div>
+                                <div class="apple-old-val">4 300 Br</div>
+                                <div class="apple-new-val">3 990 Br</div>
+                            </div>
+                            <button type="button" class="btn-apple-sm">Проект</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div> <!-- Конец grid-apple-3 -->
+    </div>
+</section>
+
+<!-- ОТЗЫВЫ ПРЕМИУМ SWIPER -->
+<section class="apple-reviews" id="reviews">
+    <div class="container">
+        <div class="text-center" style="margin-bottom: 50px;">
+            <span class="tag-premium">// Обратная связь</span>
+            <h2>Отзывы наших заказчиков</h2>
+            <p style="color: var(--apple-gray); max-width: 500px; margin: 10px auto 0;">Реальный опыт людей, которые уже доверили нам благоустройство своих участков.</p>
+        </div>
+
+        <div class="reviews-slider-container">
+            <!-- Главный контейнер Swiper -->
+            <div class="swiper mySwiper">
+                <div class="swiper-wrapper">
+
+                    <!-- Отзыв 1 -->
+                    <div class="swiper-slide">
+                        <div class="apple-review-card">
+                            <p class="review-text-style">«Заказывали хозблок 6х3 с верандой для дачи. Ребята превзошли все ожидания. Материал сухой, пахнет хвоей, геометрия идеальная. Привезли домокомплект утром, а уже к вечеру объект стоял полностью готовый, со всей фурнитурой. Сборщики сработали профессионально и аккуратно.»</p>
+                            <div class="review-footer-info">
+                                <div class="review-user">Михаил Котов</div>
+                                <div class="review-town">📍 Минский р-н, СТ «Зеленый бор»</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Отзыв 2 -->
+                    <div class="swiper-slide">
+                        <div class="apple-review-card">
+                            <p class="review-text-style">«Искали качественную современную бытовку для хранения инвентаря. Менеджер помог выбрать комплектацию с заменой кровли на мягкую черепицу. Цена по договору зафиксировалась и не выросла ни на рубль. Рекомендую как надежного представителя завода.»</p>
+                            <div class="review-user">Ольга Воронец</div>
+                            <div class="review-town">📍 г. Смолевичи</div>
+                        </div>
+                    </div>
+
+                    <!-- Отзыв 3 -->
+                    <div class="swiper-slide">
+                        <div class="apple-review-card">
+                            <p class="review-text-style">«Построили отличный садовый домик на участке. Все узлы пригнаны идеально, двери не клинят, окна ПВХ стоят ровно. Очень вежливая бригада монтажников, управились за один световой день. Будем обращаться еще для постройки бани.»</p>
+                            <div class="review-user">Дмитрий Акулич</div>
+                            <div class="review-town">📍 Фаниполь</div>
+                        </div>
+                    </div>
+
+                    <!-- Отзыв 4 -->
+                    <div class="swiper-slide">
+                        <div class="apple-review-card">
+                            <p class="review-text-style">«Отличный дилер завода Листвич! Заказывали хозблок 4х2 Дуэт с туалетом. Качество сборки на высоте, древесина идеально гладкая, без сучков и трещин. Соседи по даче уже пришли смотреть и взяли контакты сайта. Успехов вам!»</p>
+                            <div class="review-user">Сергей Кравченко</div>
+                            <div class="review-town">📍 д. Колодищи</div>
+                        </div>
+                    </div>
+
+                </div> <!-- /swiper-wrapper -->
+
+                <!-- Нижние точки пагинации Swiper -->
+                <div class="swiper-pagination"></div>
+            </div> <!-- /swiper -->
+
+            <!-- Стрелки навигации Swiper -->
+            <div class="swiper-button-prev"></div>
+            <div class="swiper-button-next"></div>
+        </div>
+    </div>
+</section>
+
+
+
+<!-- ГЕОГРАФИЯ И ЖИВАЯ КАРТА ОБЪЕКТОВ -->
+<section class="apple-map-section" id="geography">
+    <div class="container">
+        <div class="row align-items-center" style="margin-bottom: 45px;">
+            <div class="col-lg-6">
+                <span class="tag-premium">// География застройки</span>
+                <h2 style="margin-bottom: 0; text-align: left;">Карта выполненных объектов</h2>
+            </div>
+            <div class="col-lg-6">
+                <p style="color: var(--apple-gray); margin-bottom: 0; font-size: 1rem;">Мы доставляем деревянные
+                    конструкции манипулятором и собираем их под ключ в любой точке Беларуси. Нажмите на метку на карте,
+                    чтобы посмотреть параметры и стоимость сданного объекта.</p>
+            </div>
+        </div>
+
+        <!-- Обертка для карты с Apple-скруглениями -->
+        <div class="apple-map-box">
+            <iframe src="https://yandex.ru/map-widget/v1/?um=constructor%3A7d5d6fb7c4f5d5103b9e4aeca82124fef1238cb31f24f604bb4b22e467dfa0f0&amp;source=constructor"
+                    frameborder="0" allowfullscreen="true"></iframe>
+        </div>
+    </div>
+</section>
+
+<!-- ПОДВАЛ -->
+<footer class="apple-footer" id="contacts">
+    <div class="container">
+        <div class="footer-flex">
+            <div class="footer-left">
+                <div class="footer-logo-text">ЛИСТВИЧ<span>.</span>ДИЛЕР</div>
+                <p style="color: var(--apple-gray); font-size: 0.95rem; max-width: 480px;">Проектирование и производство
+                    малых архитектурных форм из хвойных пород дерева. Официальные дилерские поставки продукции завода
+                    ООО «Листвич» по всей Республике Беларусь.</p>
+            </div>
+            <div class="footer-right">
+                <span style="color: var(--eco-wood); font-size: 0.75rem; font-weight: 700; letter-spacing: 0.05em; display: block; margin-bottom: 8px;">ОТДЕЛ ПРОДАЖ</span>
+                <a href="tel:+375290000000" class="footer-phone-style">+375 (29) 000-00-00</a>
+                <p style="color: var(--apple-gray); font-size: 0.85rem;">Прием заказов: ежедневно с 09:00 до 21:00</p>
+            </div>
+        </div>
+        <div style="border-top: 1px solid var(--apple-border); margin-top: 40px; padding-top: 20px; display: flex; flex-wrap: wrap; justify-content: space-between; font-size: 0.8rem; color: var(--apple-gray);">
+            <div>© 2026 ЛИСТВИЧ.ДИЛЕР — Все права защищены.</div>
+            <div>Технические параметры носят ознакомительный характер и не являются офертой.</div>
+        </div>
+    </div>
+</footer>
+
+<!-- МОБИЛЬНАЯ ПАНЕЛЬ -->
+<div class="apple-mobile-nav">
+    <a href="tel:+375298059997">📞 ПОЗВОНИТЬ</a>
+    <a href="https://viber.click" style="color: #24b456;">💬 ВАЙБЕР</a>
+</div>
+
+<!-- JAVASCRIPT ЛОГИКА ЖИВОГО КАЛЬКУЛЯТОРА -->
+<script>
+    document.addEventListener("DOMContentLoaded", () => {
+        const form = document.getElementById("constructor-form");
+        const livePriceElement = document.getElementById("live-price");
+        const claddingSelect = document.getElementById("cladding-select");
+        const roofSelect = document.getElementById("roof-select");
+
+        function calculatePrice() {
+            const checkedSizeInput = form.querySelector('input[name="size"]:checked');
+            const basePrice = parseInt(checkedSizeInput ? checkedSizeInput.value : 0, 10);
+            const claddingPrice = parseInt(claddingSelect.value || 0, 10);
+            const roofPrice = parseInt(roofSelect.value || 0, 10);
+
+            const totalPrice = basePrice + claddingPrice + roofPrice;
+
+            // Форматируем цену с красивым пробелом перед тысячами
+            livePriceElement.textContent = totalPrice.toString().replace(/\B(?=(\d{3})+(?!\d))/g, " ") + " Br";
+        }
+
+        // Живой пересчет на любые изменения радио-кнопок и селектов
+        form.querySelectorAll('input[name="size"]').forEach(radio => {
+            radio.addEventListener("change", calculatePrice);
+        });
+        claddingSelect.addEventListener("change", calculatePrice);
+        roofSelect.addEventListener("change", calculatePrice);
+    });
+</script>
+
+<script>
+    document.addEventListener("DOMContentLoaded", () => {
+        // === 1. ЛОГИКА ЖИВОГО КАЛЬКУЛЯТОРА ===
+        const formCalc = document.getElementById("constructor-form");
+        const livePriceElement = document.getElementById("live-price");
+        const claddingSelect = document.getElementById("cladding-select");
+        const roofSelect = document.getElementById("roof-select");
+
+        function calculatePrice() {
+            if (!formCalc || !livePriceElement) return;
+            const checkedSizeInput = formCalc.querySelector('input[name="size"]:checked');
+            const basePrice = parseInt(checkedSizeInput ? checkedSizeInput.value : 0, 10);
+            const claddingPrice = parseInt(claddingSelect.value || 0, 10);
+            const roofPrice = parseInt(roofSelect.value || 0, 10);
+
+            const totalPrice = basePrice + claddingPrice + roofPrice;
+            livePriceElement.textContent = totalPrice.toString().replace(/\B(?=(\d{3})+(?!\d))/g, " ") + " Br";
+        }
+
+        if (formCalc) {
+            formCalc.querySelectorAll('input[name="size"]').forEach(radio => {
+                radio.addEventListener("change", calculatePrice);
+            });
+            claddingSelect?.addEventListener("change", calculatePrice);
+            roofSelect?.addEventListener("change", calculatePrice);
+        }
+
+        // === 2. ЛОГИКА СМАРТ-ФИЛЬТРАЦИИ КАТАЛОГА (ФРОНТЕНД №3) ===
+        const filterButtons = document.querySelectorAll(".filter-btn");
+        const catalogItems = document.querySelectorAll(".catalog-item");
+
+        filterButtons.forEach(button => {
+            button.addEventListener("click", () => {
+                // Убираем активный стиль у всех кнопок и добавляем текущей
+                filterButtons.forEach(btn => btn.style.background = "var(--apple-dark)");
+                button.style.background = "var(--eco-wood)"; // Подсвечиваем активную вкладку ореховым цветом
+
+                const filterValue = button.getAttribute("data-filter");
+
+                catalogItems.forEach(item => {
+                    const itemCategory = item.getAttribute("data-category");
+
+                    if (filterValue === "all" || itemCategory === filterValue) {
+                        item.style.display = "block"; // Показываем нужные карточки
+                    } else {
+                        item.style.display = "none";  // Плавно скрываем лишние
+                    }
+                });
+            });
+        });
+    });
+
+
+</script>
+
+<!-- 1. Сначала загружаем сам движок Swiper (он создаёт глобальный объект Swiper) -->
+<script src="swiper/swiper-bundle.min.js"></script>
+
+<!-- 2. И только ПОСЛЕ этого запускаем наш кастомный код, который его использует -->
+<script>
+    document.addEventListener("DOMContentLoaded", () => {
+
+        // === ОФИЦИАЛЬНАЯ ИНИЦИАЛИЗАЦИЯ SWIPER.JS ===
+        const swiper = new Swiper('.mySwiper', {
+            slidesPerView: 1,       /* 1 отзыв на мобилках */
+            spaceBetween: 24,       /* Зазор */
+            loop: true,             /* Бесконечный прокрут */
+            grabCursor: true,       /* Ручка-курсор */
+            pagination: { el: '.swiper-pagination', clickable: true },
+            navigation: { nextEl: '.swiper-button-next', prevEl: '.swiper-button-prev' },
+            breakpoints: {
+                992: { slidesPerView: 2 } /* 2 отзыва на десктопе */
+            }
+        });
+
+        // === ЛОГИКА ЖИВОГО КАЛЬКУЛЯТОРА ===
+        const formCalc = document.getElementById("constructor-form");
+        const livePriceElement = document.getElementById("live-price");
+        const claddingSelect = document.getElementById("cladding-select");
+        const roofSelect = document.getElementById("roof-select");
+
+        function calculatePrice() {
+            if (!formCalc || !livePriceElement) return;
+            const checkedSizeInput = formCalc.querySelector('input[name="size"]:checked');
+            const basePrice = parseInt(checkedSizeInput ? checkedSizeInput.value : 0, 10);
+            const claddingPrice = parseInt(claddingSelect.value || 0, 10);
+            const roofPrice = parseInt(roofSelect.value || 0, 10);
+
+            const totalPrice = basePrice + claddingPrice + roofPrice;
+            livePriceElement.textContent = totalPrice.toString().replace(/\B(?=(\d{3})+(?!\d))/g, " ") + " Br";
+        }
+
+        if (formCalc) {
+            formCalc.querySelectorAll('input[name="size"]').forEach(radio => {
+                radio.addEventListener("change", calculatePrice);
+            });
+            claddingSelect?.addEventListener("change", calculatePrice);
+            roofSelect?.addEventListener("change", calculatePrice);
+        }
+
+        // === ЛОГИКА СМАРТ-ФИЛЬТРАЦИИ КАТАЛОГА ===
+        const filterButtons = document.querySelectorAll(".filter-btn");
+        const catalogItems = document.querySelectorAll(".catalog-item");
+
+        filterButtons.forEach(button => {
+            button.addEventListener("click", () => {
+                filterButtons.forEach(btn => btn.style.background = "var(--apple-dark)");
+                button.style.background = "var(--eco-wood)";
+                const filterValue = button.getAttribute("data-filter");
+
+                catalogItems.forEach(item => {
+                    const itemCategory = item.getAttribute("data-category");
+                    if (filterValue === "all" || itemCategory === filterValue) {
+                        item.style.display = "block";
+                    } else {
+                        item.style.display = "none";
+                    }
+                });
+            });
+        });
+
+    });
+</script>
+</body>
+</html>
+
+
+</body>
+</html>
